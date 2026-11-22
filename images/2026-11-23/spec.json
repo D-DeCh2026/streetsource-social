@@ -1,0 +1,80 @@
+[
+ {
+  "type": "stat",
+  "kicker": "US INDIE STORES",
+  "big": "381K",
+  "line": "Physical albums sold at US independent record stores in one week, up 9.6% from the same week last year.",
+  "src": "Source: Luminate, week ending Nov. 5, 2026",
+  "size": 250,
+  "file": "2026-11-23_indie-week44-1"
+ },
+ {
+  "type": "news",
+  "kicker": "US INDIE STORES",
+  "head": "No. 1 at indie stores",
+  "line": "Queens of the Stone Age's Perfecth sold 10,400 copies at indie shops that week.",
+  "src": "Source: Luminate, week ending Nov. 5, 2026",
+  "size": 140,
+  "file": "2026-11-23_indie-week44-2"
+ },
+ {
+  "type": "stat",
+  "kicker": "US INDIE STORES",
+  "big": "9,913",
+  "line": "Of those 10,400 copies, this many were bought in person. Only 487 sold online.",
+  "src": "Source: Luminate, week ending Nov. 5, 2026",
+  "size": 240,
+  "file": "2026-11-23_indie-week44-3"
+ },
+ {
+  "type": "news",
+  "kicker": "US INDIE STORES",
+  "head": "Release week lives at the counter",
+  "line": "A big new record still sells best where people can pick it up and talk about it.",
+  "src": "Source: Luminate",
+  "size": 135,
+  "file": "2026-11-23_indie-week44-4"
+ },
+ {
+  "type": "news",
+  "kicker": "BUYING DAY",
+  "head": "\"Do you buy collections?\"",
+  "line": "Yes! \"Great. It's 300 records. All Mantovani and 101 Strings.\"",
+  "size": 135,
+  "file": "2026-11-24_collections"
+ },
+ {
+  "type": "news",
+  "kicker": "STORE SPOTLIGHT",
+  "head": "Third shop in Vegas",
+  "line": "Zia Records is now open in North Las Vegas at 1366 W Cheyenne Ave.",
+  "src": "Source: ziarecords.com",
+  "size": 140,
+  "file": "2026-11-25_zia-cheyenne"
+ },
+ {
+  "type": "news",
+  "kicker": "RSD BLACK FRIDAY",
+  "head": "Tomorrow. Indie shops only.",
+  "line": "180+ exclusive releases, one day. Not every shop carries every title, so check what yours ordered.",
+  "src": "Source: Hypebot; News10",
+  "size": 140,
+  "file": "2026-11-26_rsd-bf-tomorrow"
+ },
+ {
+  "type": "prompt",
+  "kicker": "SHOP LOCAL",
+  "head": "$20 and 10 minutes",
+  "line": "Your local shop, today. What are you walking out with?",
+  "size": 175,
+  "file": "2026-11-28_twenty-bucks"
+ },
+ {
+  "type": "prompt",
+  "kicker": "RECORD STORE DAY",
+  "head": "The lawn chair guy",
+  "line": "In line since 2 a.m. Wants the one release you got a single copy of.",
+  "size": 170,
+  "file": "2026-11-29_lawn-chair"
+ }
+]
