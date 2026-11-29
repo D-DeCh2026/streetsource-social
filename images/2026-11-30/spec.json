@@ -1,0 +1,107 @@
+[
+ {
+  "type": "stat",
+  "kicker": "US INDIE STORES",
+  "big": "457.7K",
+  "line": "Physical albums sold at US independent record stores in the week of Nov. 13-19, up 30.7% from the same week last year.",
+  "src": "Source: Luminate, week ending Nov. 19, 2026",
+  "size": 240,
+  "file": "2026-11-30_indie-week46-1"
+ },
+ {
+  "type": "stat",
+  "kicker": "US INDIE STORES",
+  "big": "489",
+  "line": "Indie stores and their web shops reported sales that week. The most for one week since SoundScan began in 1991.",
+  "src": "Source: Luminate, week ending Nov. 19, 2026",
+  "size": 250,
+  "file": "2026-11-30_indie-week46-2"
+ },
+ {
+  "type": "news",
+  "kicker": "US INDIE STORES",
+  "head": "No. 1 at indie stores",
+  "line": "U2's Carnaval De Luz sold 8,995 copies at indie shops that week. 8,113 of them went over a counter.",
+  "src": "Source: Luminate, week ending Nov. 19, 2026",
+  "size": 140,
+  "file": "2026-11-30_indie-week46-3"
+ },
+ {
+  "type": "news",
+  "kicker": "US INDIE STORES",
+  "head": "The holidays came early",
+  "line": "And that was a week before Black Friday even showed up.",
+  "src": "Source: Luminate",
+  "size": 140,
+  "file": "2026-11-30_indie-week46-4"
+ },
+ {
+  "type": "prompt",
+  "kicker": "COUNTER LIFE",
+  "head": "\"It goes like...\"",
+  "line": "*hums four notes of something that could be anything*",
+  "size": 175,
+  "file": "2026-12-01_hums-four-notes"
+ },
+ {
+  "type": "news",
+  "kicker": "STORE SPOTLIGHT",
+  "head": "Two Doc's in Fort Worth",
+  "line": "Doc's Records & Vintage now has a second store, at 5212 S Hulen St.",
+  "src": "Source: docsrecords.com",
+  "size": 140,
+  "file": "2026-12-02_docs-records"
+ },
+ {
+  "type": "news",
+  "kicker": "RSD BLACK FRIDAY, UK",
+  "head": "No markdowns. Still busy.",
+  "line": "Most of retail spends Black Friday discounting. UK record shops spent it selling limited records at full price.",
+  "src": "Source: Music Week, Nov. 27, 2026",
+  "size": 135,
+  "file": "2026-12-03_uk-black-friday-1"
+ },
+ {
+  "type": "stat",
+  "kicker": "RSD BLACK FRIDAY, UK",
+  "big": "+18.6%",
+  "line": "Week-on-week jump in UK physical artist album sales around last year's RSD Black Friday.",
+  "src": "Source: Official Charts Company via Music Week",
+  "size": 230,
+  "file": "2026-12-03_uk-black-friday-2"
+ },
+ {
+  "type": "news",
+  "kicker": "RSD BLACK FRIDAY, UK",
+  "head": "A bigger list this year",
+  "line": "Organisers ERA say the number of RSD Black Friday releases is up almost 20% on last year.",
+  "src": "Source: ERA via Music Week, Nov. 27, 2026",
+  "size": 140,
+  "file": "2026-12-03_uk-black-friday-3"
+ },
+ {
+  "type": "news",
+  "kicker": "RSD BLACK FRIDAY, UK",
+  "head": "Third busiest day",
+  "line": "Banquet Records in Kingston expected Black Friday to be its third busiest day of the year at the counter.",
+  "src": "Source: Music Week, Nov. 27, 2026",
+  "size": 140,
+  "file": "2026-12-03_uk-black-friday-4"
+ },
+ {
+  "type": "prompt",
+  "kicker": "THIS OR THAT",
+  "head": "The safe pick or the stretch?",
+  "line": "Buying a record as a gift. The one they asked for, or the one you think they need to hear?",
+  "size": 170,
+  "file": "2026-12-05_gift-pick"
+ },
+ {
+  "type": "news",
+  "kicker": "PRICING",
+  "head": "\"Why is this one $35?\"",
+  "line": "180-gram. Gatefold. Colored vinyl. Numbered. Comes with a poster.",
+  "size": 140,
+  "file": "2026-12-06_why-35"
+ }
+]
