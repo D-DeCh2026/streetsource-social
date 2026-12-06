@@ -1,0 +1,106 @@
+[
+ {
+  "type": "stat",
+  "kicker": "US INDIE STORES",
+  "big": "+16.2%",
+  "line": "Physical albums sold at US independent record stores the week of Nov. 20-26, compared with the same week last year.",
+  "src": "Source: Luminate, week ending Nov. 26, 2026",
+  "size": 240,
+  "file": "2026-12-07_indie-week47-1"
+ },
+ {
+  "type": "stat",
+  "kicker": "US INDIE STORES",
+  "big": "-7.8%",
+  "line": "Total US physical music sales that same week, compared with last year.",
+  "src": "Source: Luminate, week ending Nov. 26, 2026",
+  "size": 240,
+  "file": "2026-12-07_indie-week47-2"
+ },
+ {
+  "type": "stat",
+  "kicker": "US INDIE STORES",
+  "big": "457,201",
+  "line": "Albums sold at indie stores that week. The same week last year it was 393,500.",
+  "src": "Source: Luminate (modeled indie total)",
+  "size": 220,
+  "file": "2026-12-07_indie-week47-3"
+ },
+ {
+  "type": "news",
+  "kicker": "US INDIE STORES",
+  "head": "The market dipped. Shops didn't.",
+  "line": "The holiday rush showed up at the counter a week before Black Friday did.",
+  "src": "Source: Luminate",
+  "size": 135,
+  "file": "2026-12-07_indie-week47-4"
+ },
+ {
+  "type": "prompt",
+  "kicker": "BUYING DAY",
+  "head": "Three sites. One UPC.",
+  "line": "Checking the same barcode on three distributor sites to save 40 cents. We see you. We are you.",
+  "size": 170,
+  "file": "2026-12-08_three-sites"
+ },
+ {
+  "type": "news",
+  "kicker": "STORE SPOTLIGHT",
+  "head": "Luna heads to Nashville Yards",
+  "line": "Franklin's Luna Record Shop is opening a second store at Nashville Yards.",
+  "src": "Source: lunarecordshop.com",
+  "size": 140,
+  "file": "2026-12-09_luna-nashville-yards"
+ },
+ {
+  "type": "news",
+  "kicker": "CHART HISTORY",
+  "head": "A video game on top",
+  "line": "GRAND THEFT AUTO VI: THE ALBUM is the first video game soundtrack to top the Billboard 200.",
+  "src": "Source: Luminate, week ending Nov. 26, 2026",
+  "size": 140,
+  "file": "2026-12-10_gta-album-1"
+ },
+ {
+  "type": "stat",
+  "kicker": "CHART HISTORY",
+  "big": "5,507",
+  "line": "Copies sold at US independent record stores that week. No. 1 on the Indie Physical chart.",
+  "src": "Source: Luminate, week ending Nov. 26, 2026",
+  "size": 240,
+  "file": "2026-12-10_gta-album-2"
+ },
+ {
+  "type": "stat",
+  "kicker": "CHART HISTORY",
+  "big": "5,228",
+  "line": "Of those, this many were bought in person at a shop. 279 sold online.",
+  "src": "Source: Luminate, week ending Nov. 26, 2026",
+  "size": 240,
+  "file": "2026-12-10_gta-album-3"
+ },
+ {
+  "type": "news",
+  "kicker": "CHART HISTORY",
+  "head": "Gamers shop at the counter",
+  "line": "And Justice's score for the game lands in the bins this Friday.",
+  "size": 140,
+  "file": "2026-12-10_gta-album-4"
+ },
+ {
+  "type": "prompt",
+  "kicker": "SHOP LOCAL",
+  "head": "Bought it for the cover",
+  "line": "Name a record you picked up at your local shop for the cover alone. Did the music hold up?",
+  "size": 170,
+  "file": "2026-12-12_for-the-cover"
+ },
+ {
+  "type": "prompt",
+  "kicker": "FINISH THE SENTENCE",
+  "head": "\"You know you work at a record store when...\"",
+  "line": "Go.",
+  "size": 140,
+  "file": "2026-12-13_finish-sentence"
+ }
+]
