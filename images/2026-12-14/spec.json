@@ -1,0 +1,80 @@
+[
+ {
+  "type": "stat",
+  "kicker": "RSD BLACK FRIDAY WEEK",
+  "big": "972K",
+  "line": "Albums sold at US independent record stores the week of Nov. 27 to Dec. 3, up 31.8% from the same week last year.",
+  "src": "Source: Luminate, week ending Dec. 3, 2026",
+  "size": 250,
+  "file": "2026-12-14_indie-week48-1"
+ },
+ {
+  "type": "stat",
+  "kicker": "RSD BLACK FRIDAY WEEK",
+  "big": "1.01M",
+  "line": "Albums and singles sold at indie stores that week. Only the last two April Record Store Day weeks beat it in two years.",
+  "src": "Source: Luminate, week ending Dec. 3, 2026",
+  "size": 240,
+  "file": "2026-12-14_indie-week48-2"
+ },
+ {
+  "type": "news",
+  "kicker": "RSD BLACK FRIDAY WEEK",
+  "head": "No. 1: A Charlie Brown Christmas",
+  "line": "Vince Guaraldi Trio sold 9,328 copies at indie shops that week. 9,246 of them went over a counter.",
+  "src": "Source: Luminate, week ending Dec. 3, 2026",
+  "size": 135,
+  "file": "2026-12-14_indie-week48-3"
+ },
+ {
+  "type": "news",
+  "kicker": "RSD BLACK FRIDAY WEEK",
+  "head": "CDs showed up too",
+  "line": "Indie-store CD sales jumped 52% on last year that week. Vinyl rose 27.2%.",
+  "src": "Source: Luminate",
+  "size": 140,
+  "file": "2026-12-14_indie-week48-4"
+ },
+ {
+  "type": "prompt",
+  "kicker": "COUNTER LIFE",
+  "head": "\"Is this on sale?\"",
+  "line": "*holds up a record from the dollar bin*",
+  "size": 175,
+  "file": "2026-12-15_on-sale"
+ },
+ {
+  "type": "news",
+  "kicker": "STORE SPOTLIGHT",
+  "head": "50 years and a room next door",
+  "line": "Horizon Records in Greenville, SC has The Annex at 10 W Stone Ave: pre-loved vinyl, CDs and local music history.",
+  "src": "Source: horizonrecords.net",
+  "size": 135,
+  "file": "2026-12-16_horizon-annex"
+ },
+ {
+  "type": "news",
+  "kicker": "RECORD STORE DAY",
+  "head": "RSD turns 20 in 2027",
+  "line": "The first official Record Store Day was April 19, 2008. The 20th is next spring.",
+  "src": "Source: RSD UK; Ultimate Classic Rock",
+  "size": 145,
+  "file": "2026-12-17_rsd-turns-20"
+ },
+ {
+  "type": "prompt",
+  "kicker": "SHOP LOCAL",
+  "head": "One record for anyone",
+  "line": "Name a record you'd give to anybody on your list. Then go find it at your local shop.",
+  "size": 175,
+  "file": "2026-12-19_one-record"
+ },
+ {
+  "type": "prompt",
+  "kicker": "DECEMBER AT THE COUNTER",
+  "head": "\"He likes music.\"",
+  "line": "\"Do you have something for my brother-in-law?\"",
+  "size": 175,
+  "file": "2026-12-20_brother-in-law"
+ }
+]
