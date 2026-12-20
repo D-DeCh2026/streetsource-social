@@ -1,0 +1,87 @@
+[
+ {
+  "type": "stat",
+  "kicker": "SECOND WEEK OF DECEMBER",
+  "big": "577K",
+  "line": "Albums sold at US independent record stores Dec. 4 to 10, up 14.8% from the same week last year.",
+  "src": "Source: Luminate, week ending Dec. 10, 2026",
+  "size": 250,
+  "file": "2026-12-21_indie-week49-1"
+ },
+ {
+  "type": "stat",
+  "kicker": "SECOND WEEK OF DECEMBER",
+  "big": "+8.0%",
+  "line": "All US physical album sales that same week. Indie stores grew almost twice as fast.",
+  "src": "Source: Luminate, week ending Dec. 10, 2026",
+  "size": 240,
+  "file": "2026-12-21_indie-week49-2"
+ },
+ {
+  "type": "stat",
+  "kicker": "SECOND WEEK OF DECEMBER",
+  "big": "23.6M",
+  "line": "Physical albums sold at US indie stores so far in 2026. That's 31.6% of the total, the biggest share of any channel.",
+  "src": "Source: Luminate, through Dec. 10, 2026",
+  "size": 240,
+  "file": "2026-12-21_indie-week49-3"
+ },
+ {
+  "type": "news",
+  "kicker": "SECOND WEEK OF DECEMBER",
+  "head": "It's not just your shop",
+  "line": "If the counter has felt slammed all month, the numbers agree.",
+  "size": 140,
+  "file": "2026-12-21_indie-week49-4"
+ },
+ {
+  "type": "prompt",
+  "kicker": "COUNTER LIFE",
+  "head": "\"Do you do gift wrap?\"",
+  "line": "Christmas Eve, 4:55 PM.",
+  "size": 175,
+  "file": "2026-12-22_gift-wrap"
+ },
+ {
+  "type": "news",
+  "kicker": "STORE SPOTLIGHT",
+  "head": "Turning 15 upstairs on the Square",
+  "line": "The End of All Music has sold records in Oxford, MS since 2012. Birthday party Feb. 27 with Bill Callahan and Laraaji.",
+  "src": "Source: theendofallmusic.com",
+  "size": 135,
+  "file": "2026-12-23_end-of-all-music"
+ },
+ {
+  "type": "stat",
+  "kicker": "NO. 1 AT INDIE STORES",
+  "big": "4,235",
+  "line": "Copies of A Charlie Brown Christmas sold at US indie shops Dec. 4 to 10. No. 1 for the second week running.",
+  "src": "Source: Luminate, week ending Dec. 10, 2026",
+  "size": 240,
+  "file": "2026-12-24_charlie-brown"
+ },
+ {
+  "type": "prompt",
+  "kicker": "CHRISTMAS MORNING",
+  "head": "\"I wonder what this is.\"",
+  "line": "*holds a flat, square, 12-inch present*",
+  "size": 155,
+  "file": "2026-12-25_wonder-what"
+ },
+ {
+  "type": "prompt",
+  "kicker": "SHOP LOCAL",
+  "head": "Gift card money",
+  "line": "Name the first record it's going toward. Your local shop would love to help you spend it.",
+  "size": 175,
+  "file": "2026-12-26_gift-card"
+ },
+ {
+  "type": "prompt",
+  "kicker": "COUNTER LIFE",
+  "head": "\"Can you hold this for me?\"",
+  "line": "\"Great. I'll be back in March.\"",
+  "size": 170,
+  "file": "2026-12-27_hold-shelf"
+ }
+]
