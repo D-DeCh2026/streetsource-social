@@ -1,0 +1,106 @@
+[
+ {
+  "type": "stat",
+  "kicker": "2026 AT INDIE STORES",
+  "big": "23.6M",
+  "line": "Physical albums sold at US independent record stores this year, through Dec. 10.",
+  "src": "Source: Luminate, through Dec. 10, 2026",
+  "size": 240,
+  "file": "2026-12-28_indie-2026-1"
+ },
+ {
+  "type": "stat",
+  "kicker": "2026 AT INDIE STORES",
+  "big": "31.6%",
+  "line": "Their share of all US physical album sales. No other channel sold more.",
+  "src": "Source: Luminate, through Dec. 10, 2026",
+  "size": 240,
+  "file": "2026-12-28_indie-2026-2"
+ },
+ {
+  "type": "stat",
+  "kicker": "2026 AT INDIE STORES",
+  "big": "28.5%",
+  "line": "Mass merchants' share, the next biggest. Online retailers were at 26.3%.",
+  "src": "Source: Luminate, through Dec. 10, 2026",
+  "size": 240,
+  "file": "2026-12-28_indie-2026-3"
+ },
+ {
+  "type": "news",
+  "kicker": "2026 AT INDIE STORES",
+  "head": "Three weeks still to count",
+  "line": "Those numbers stop at Dec. 10. The last stretch of holiday sales isn't in there yet.",
+  "size": 135,
+  "file": "2026-12-28_indie-2026-4"
+ },
+ {
+  "type": "prompt",
+  "kicker": "THE WEEK AFTER CHRISTMAS",
+  "head": "\"Can I exchange this?\"",
+  "line": "\"I already have it.\" It still has our price sticker on it.",
+  "size": 165,
+  "file": "2026-12-29_exchange"
+ },
+ {
+  "type": "news",
+  "kicker": "STORE SPOTLIGHT",
+  "head": "Two shops for Carolina Soul",
+  "line": "Downtown Durham on East Main, and now a container at Boxyard RTP, right across from the stage.",
+  "src": "Source: carolinasoul.com",
+  "size": 135,
+  "file": "2026-12-30_carolina-soul"
+ },
+ {
+  "type": "stat",
+  "kicker": "UK VINYL IN 2026",
+  "big": "8.3M",
+  "line": "Vinyl records the UK is on pace to sell this year, up as much as 10% on 2025.",
+  "src": "Source: BPI and ERA figures, via The Guardian",
+  "size": 250,
+  "file": "2026-12-31_uk-vinyl-1"
+ },
+ {
+  "type": "stat",
+  "kicker": "UK VINYL IN 2026",
+  "big": "19",
+  "line": "Straight years of growth. The only other run that long was 1956 to 1975.",
+  "src": "Source: BPI and ERA figures, via The Guardian",
+  "size": 260,
+  "file": "2026-12-31_uk-vinyl-2"
+ },
+ {
+  "type": "stat",
+  "kicker": "UK VINYL IN 2026",
+  "big": "200K",
+  "line": "Just over this many vinyl records sold in the UK in 2007, the low point.",
+  "src": "Source: BPI and ERA figures, via The Guardian",
+  "size": 250,
+  "file": "2026-12-31_uk-vinyl-3"
+ },
+ {
+  "type": "stat",
+  "kicker": "UK VINYL IN 2026",
+  "big": "500+",
+  "line": "Independent record shops in the UK today, up from a low of 319.",
+  "src": "Source: BPI and ERA figures, via The Guardian",
+  "size": 250,
+  "file": "2026-12-31_uk-vinyl-4"
+ },
+ {
+  "type": "prompt",
+  "kicker": "SHOP LOCAL",
+  "head": "First record of 2027",
+  "line": "Whatever you buy at your local shop today sets the tone for the year. No pressure.",
+  "size": 175,
+  "file": "2027-01-02_first-record"
+ },
+ {
+  "type": "prompt",
+  "kicker": "NEW YEAR'S RESOLUTION",
+  "head": "\"Do you buy collections?\"",
+  "line": "Resolution: no new collections until the back room is cleared out. It lasted until the phone rang on Jan. 2.",
+  "size": 145,
+  "file": "2027-01-03_resolution"
+ }
+]
